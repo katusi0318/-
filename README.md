@@ -1,5 +1,5 @@
 # -
-<!DOCTYPE html>
+
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
@@ -151,7 +151,7 @@
             </table>
         </section>
 
-        <div class="btn-container">
+        <div https://saijo-ah.esnet.ed.jp/class="btn-container">
             <!-- 修正箇所：ボタンの文言を指定の「ホーム | 愛媛県立西条農業高等学校」に変更しました -->
             <a href="https://saijo-ah.esnet.ed.jp/" target="_blank" class="btn btn-school">ホーム | 愛媛県立西条農業高等学校</a>
             
